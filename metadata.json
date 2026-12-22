@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUS CONNECT — Central Data Management Portal",
+  "description": "Central college administration and student data management portal integrating with CAMPUS CONNECT via a shared Supabase PostgreSQL backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
